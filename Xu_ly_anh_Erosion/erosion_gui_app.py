@@ -358,3 +358,4 @@ if __name__ == "__main__":
     window = ErosionGUI()
     window.show()
     sys.exit(app.exec_())
+    # EOF
